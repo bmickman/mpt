@@ -100,17 +100,16 @@ pricing:
       link: "#contact-section"
         
 
-    - name: "Student/Starving Artist Discount"
-      subname: "Available to current music students (enrolled in class or private lessons), Artists under 30 years old"
+    - name: "Book Ahead To Save!"
+      subname: "Book At least 8 Days In Advance"
       price: "$165"
       list:
         - value: "Piano Tuning"
         - value: "Residences only"
         - value: "No ticketed events"  
-        - value: "NYC 5 boroughs only"
+        - value: "Manhattan, Brooklyn, or Queens only"
         - value: "Flexible scheduling!"        
         - value: "Piano tunings always come with a (same-visit) pitch raise (no extra charge)"
-        - value: "Discounted rate MUST be approved before tuning appointments"               
 
 
       button: "Schedule Today!"
