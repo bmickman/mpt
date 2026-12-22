@@ -2,7 +2,7 @@
 baseURL = "https://manhattanpianotuner.com/" #YOUR SITE URL
 languageCode = "en-us"
 theme = "mytheme"
-resourceDir = "../resources"
+resourceDir = "resources"
 paginate = 6
 summaryLength = 20
 DefaultContentLanguage = "en"
